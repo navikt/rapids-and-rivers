@@ -110,6 +110,14 @@ Versjonen vil har formatet:
 
 For å "skippe" en release kan en legge til melding `[ci skip]` på git commit melding.
 
+# Automatisk oppdatering av avhengigheter
+
+Dependabot lager PR-er for Gradle og GitHub Actions (se `.github/dependabot.yml`). Workflowen `dependabot-automerge.yml` slår på automerge for alle Dependabot-PR-er som ikke er major-oppdateringer.
+
+PR-en legges i merge queue når sjekken `test` (`pull-request.yml`) er grønn. Køen kjører `test` på nytt via `merge_group`-triggeren før den merges.
+
+Dette krever at `Allow auto-merge` er slått på for reposet, og at en ruleset for standardgrenen har `test` som påkrevd sjekk og `Require merge queue`. Major-oppdateringer må merges manuelt.
+
 # Henvendelser
 
 Spørsmål knyttet til koden eller prosjektet kan stilles som issues her på GitHub.
