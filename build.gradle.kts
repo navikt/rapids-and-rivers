@@ -1,13 +1,13 @@
 val slf4jVersion = "2.0.20"
-val ktorVersion = "3.6.2"
-val micrometerRegistryPrometheusVersion = "1.18.0"
+val ktorVersion = "3.6.3"
+val micrometerRegistryPrometheusVersion = "1.18.1"
 val junitJupiterVersion = "6.1.3"
-val logbackClassicVersion = "1.6.8"
+val logbackClassicVersion = "1.6.10"
 val logbackEncoderVersion = "9.0"
 val otelLogbackVersion = "2.34.0-alpha"
-val awaitilityVersion = "4.4.0"
+val awaitilityVersion = "4.4.1"
 val testcontainersVersion = "2.0.5"
-val jacksonVersion = "3.3.0"
+val jacksonVersion = "3.3.1"
 val jacksonAnnotationsVersion = "2.23"
 val prometheusMetricsCoreVersion = "1.10.0"
 
@@ -15,7 +15,7 @@ group = "com.github.navikt"
 version = properties["version"] ?: "local-build"
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("java")
     id("maven-publish")
 }
