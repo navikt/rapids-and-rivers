@@ -1,4 +1,4 @@
-val awaitilityVersion = "4.4.0"
+val awaitilityVersion = "4.4.1"
 val otelVersion = "2.34.0"
 val kotlinxCoroutinesVersion = "1.11.0"
 
@@ -15,6 +15,6 @@ dependencies {
     testImplementation("org.awaitility:awaitility:$awaitilityVersion")
     testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:$kotlinxCoroutinesVersion")
 
-    testImplementation("ch.qos.logback:logback-classic:1.6.8")
+    testImplementation("ch.qos.logback:logback-classic:1.6.10")
     testImplementation("net.logstash.logback:logstash-logback-encoder:9.0")
 }
